@@ -1,0 +1,26 @@
+[
+  {
+    "time": "2026-12-08 13:36",
+    "label": "AI deck on",
+    "ai_deck": true,
+    "seconds": 120,
+    "received_pct": 100.0,
+    "gaps_over_0.5s": [],
+    "link_lost": null,
+    "quality_min": 99.5,
+    "quality_mean": 100.0,
+    "rssi_mean": null
+  },
+  {
+    "time": "2026-12-08 13:38",
+    "label": "AI deck off",
+    "ai_deck": true,
+    "seconds": 120,
+    "received_pct": 100.0,
+    "gaps_over_0.5s": [],
+    "link_lost": null,
+    "quality_min": 100.0,
+    "quality_mean": 100.0,
+    "rssi_mean": null
+  }
+]

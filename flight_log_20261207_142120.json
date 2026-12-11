@@ -1,0 +1,19 @@
+{
+  "label": "default",
+  "side": 0.5,
+  "height": 0.5,
+  "velocity": 0.2,
+  "gains": {
+    "posCtlPid.xKp": 2.0,
+    "posCtlPid.yKp": 2.0,
+    "velCtlPid.vxKp": 25.0,
+    "velCtlPid.vyKp": 25.0
+  },
+  "corner_errors_cm": [
+    3.42,
+    1.78,
+    1.19,
+    2.36
+  ],
+  "measured_landing_cm": null
+}

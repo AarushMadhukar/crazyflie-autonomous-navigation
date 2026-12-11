@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11 15:24",
+  "image_size": [
+    324,
+    244
+  ],
+  "rms_px": 1.5343665836900164,
+  "K": [
+    [
+      142.58516650158498,
+      0.0,
+      227.15051707152554
+    ],
+    [
+      0.0,
+      143.89275230971268,
+      170.49969847144007
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist": [
+    0.014547520077516762,
+    -0.23133100041001475,
+    0.002587441124371065,
+    -0.009799803516452984,
+    0.2517878302962971
+  ],
+  "photos": 30,
+  "square_mm": 25.5,
+  "board": "screen",
+  "tilt_range_deg": 46.124207724887754,
+  "coverage": [
+    0.2452909681532118,
+    0.37613374678815
+  ],
+  "problems": [
+    "the board stayed in one part of the picture (moved 25% across, 38% up/down): put it in every part of the picture"
+  ],
+  "photos_dir": "/Users/apple/crazyflie/aideck/calib_photos/20261211_152224"
+}

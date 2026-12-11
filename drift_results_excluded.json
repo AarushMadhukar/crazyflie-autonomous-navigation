@@ -1,0 +1,74 @@
+[
+  {
+    "time": "2026-12-08 13:47",
+    "corner": 1,
+    "target_cm": [
+      50.0,
+      0.0
+    ],
+    "estimate_cm": [
+      51.4,
+      -0.2
+    ],
+    "real_cm": [
+      46.0,
+      3.0
+    ],
+    "height": 0.5,
+    "velocity": 0.2,
+    "gains": {
+      "posCtlPid.xKp": 2.0,
+      "posCtlPid.yKp": 2.0,
+      "velCtlPid.vxKp": 20.0,
+      "velCtlPid.vyKp": 20.0
+    }
+  },
+  {
+    "time": "2026-12-08 13:55",
+    "corner": 1,
+    "target_cm": [
+      50.0,
+      0.0
+    ],
+    "estimate_cm": [
+      54.2,
+      0.1
+    ],
+    "real_cm": [
+      56.0,
+      2.0
+    ],
+    "height": 0.5,
+    "velocity": 0.2,
+    "gains": {
+      "posCtlPid.xKp": 2.0,
+      "posCtlPid.yKp": 2.0,
+      "velCtlPid.vxKp": 20.0,
+      "velCtlPid.vyKp": 20.0
+    }
+  },
+  {
+    "time": "2026-12-08 13:57",
+    "corner": 2,
+    "target_cm": [
+      50.0,
+      50.0
+    ],
+    "estimate_cm": [
+      50.2,
+      53.1
+    ],
+    "real_cm": [
+      108.0,
+      46.0
+    ],
+    "height": 0.5,
+    "velocity": 0.2,
+    "gains": {
+      "posCtlPid.xKp": 2.0,
+      "posCtlPid.yKp": 2.0,
+      "velCtlPid.vxKp": 20.0,
+      "velCtlPid.vyKp": 20.0
+    }
+  }
+]

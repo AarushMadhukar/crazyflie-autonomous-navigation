@@ -1,0 +1,196 @@
+[13:14:29] Restarting the drone over the radio ...
+[13:14:32] Recording drone console for 25 s while the AI deck boots ...
+[13:14:57] Testing the image stream over Wi-Fi for 90 s - stay on the drone Wi-Fi ...
+[13:14:57] WIFI: connected to deck image port
+[13:16:27] WIFI: no data for the last 74.6s (stalled at 15.6s)
+[13:16:27] WIFI: 55 frames (4381929 bytes) in 90s; gaps over 2s (start s, length s): [(15.6, 74.6)]
+
+--- drone console (AI deck related) ---
+SYS: ----------------------------
+SYS: Crazyflie 2.1 Brushless is up and running!
+SYS: Build 0:54f31e243a0b (2026.08) CLEAN
+SYS: I am 0x33323336303451070040001E and I have 1024KB of flash!
+DECK_DISCOVERY: Backend found: onewire
+DECK_DISCOVERY: Backend found: deckctrl
+DECK_CORE: 2 deck(s) found
+DECK_CORE: Calling INIT on driver bcFlow2 for deck 0
+DECK_CORE: Calling INIT on driver bcAI for deck 1
+CPX-EXT-ROUTER: Waiting for CPX External router initialization
+CPX-EXT-ROUTER: CPX External router initialized, CPX_VERSION: 0
+AIDECK: Not setting up WiFi
+SYS: About to run tests in system.c.
+SYS: NRF51 version: 2026.08 (C21B)
+DECK_CORE: Deck 0 test [OK].
+DECK_CORE: Deck 1 test [OK].
+SYS: Self test passed!
+STAB: Wait for sensor calibration...
+SYS: Free heap: 8456 bytes
+CPX: ESP32: I (798) SYS: Initialized
+CPX: ESP32: I (798) DISCOVERY: Hostname is aideck-C0ABE8
+CPX: ESP32: I (798) DISCOVERY: MAC (STA) is 38:18:2b:c0:ab:e8
+CPX: GAP8: -- WiFi image streamer example --
+CPX: GAP8: Setting up WiFi AP
+CPX: GAP8: Starting camera task...
+CPX: ESP32: I (3198) WIFI: wifi_init_softap finished
+CPX: ESP32: I (3268) WIFI: station:b6:af:60:b9:77:7c join, AID=1
+CPX: ESP32: I (25778) WIFI: Connection accepted
+CPX: ESP32: I (25778) WIFI: Client connected
+CPX: CPX connected
+CPX: GAP8: Wifi client connection status: 1
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=6 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=20 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=75 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=467 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=114 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=35 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=36 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=76 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=28 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=32 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=65 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=37 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=28 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=36 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=76 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=37 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=27 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=48 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=51 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=390 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=1413 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=614 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=1796 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=35 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=2088 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=373 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=30 ms
+
+--- full console ---
+SYS: ----------------------------
+SYS: Crazyflie 2.1 Brushless is up and running!
+SYS: Build 0:54f31e243a0b (2026.08) CLEAN
+SYS: I am 0x33323336303451070040001E and I have 1024KB of flash!
+CFGBLK: v1, verification [OK]
+DECK_DISCOVERY: Backend found: onewire
+DECK_DISCOVERY: Backend found: deckctrl
+DECK_CORE: 2 deck(s) found
+DECK_CORE: Calling INIT on driver bcFlow2 for deck 0
+ZR2: Z-down sensor [OK]
+PMW: Motion chip id: 0x49:0xB6
+DECK_CORE: Calling INIT on driver bcAI for deck 1
+CPX-EXT-ROUTER: Waiting for CPX External router initialization
+CPX-EXT-ROUTER: CPX External router initialized, CPX_VERSION: 0
+AIDECK: Not setting up WiFi
+IMU: BMI088: Using I2C interface.
+IMU: BMI088 Gyro connection [OK].
+IMU: BMI088 Accel connection [OK]
+IMU: BMP390 I2C connection [OK]
+ESTIMATOR: Using Kalman (2) estimator
+CONTROLLER: Using PID (1) controller
+MTR-DRV: Using brushless motor driver: BIDIR-DSHOT300
+SYS: About to run tests in system.c.
+SYS: NRF51 version: 2026.08 (C21B)
+EEPROM: I2C connection [OK].
+STORAGE: Storage check [OK].
+IMU: BMI088 gyro self-test [OK]
+DECK_CORE: Deck 0 test [OK].
+DECK_CORE: Deck 1 test [OK].
+SYS: Self test passed!
+STAB: Wait for sensor calibration...
+SYS: Free heap: 8456 bytes
+CPX: ESP32: I (798) SYS: Initialized
+CPX: ESP32: I (798) DISCOVERY: Hostname is aideck-C0ABE8
+CPX: ESP32: I (798) DISCOVERY: MAC (STA) is 38:18:2b:c0:ab:e8
+CPX: GAP8: -- WiFi image streamer example --
+STAB: Starting stabilizer loop
+CPX: GAP8: Setting up WiFi AP
+CPX: GAP8: Starting camera task...
+CPX: ESP32: I (3198) WIFI: wifi_init_softap finished
+CPX: ESP32: I (3268) WIFI: station:b6:af:60:b9:77:7c join, AID=1
+CPX: ESP32: I (25778) WIFI: Connection accepted
+CPX: ESP32: I (25778) WIFI: Client connected
+CPX: CPX connected
+CPX: GAP8: Wifi client connection status: 1
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=6 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=20 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=75 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=467 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=114 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=35 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=36 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=76 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=28 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=32 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=65 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=37 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=28 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=33 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=36 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=25 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=76 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=37 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=27 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=48 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=51 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=390 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=30 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=34 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=31 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=29 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=1413 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=614 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=1796 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=35 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=2088 ms
+CPX: GAP8: capture=76ms, encoding=0 ms (79056 bytes), transfer=373 ms
+CPX: GAP8: capture=75ms, encoding=0 ms (79056 bytes), transfer=30 ms

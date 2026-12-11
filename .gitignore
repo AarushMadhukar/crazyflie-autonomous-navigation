@@ -1,0 +1,26 @@
+# Python environments, toolchain, third-party sources (rebuildable / downloadable - see README)
+crazyflie-env/
+aideck-env/
+tools/
+/src/
+aideck/src/
+cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# build outputs and third-party binaries
+firmware/app_lookstop/build/
+firmware/firmware-cf21bl-2026.10.zip
+firmware/crazyradio2-5.5.uf2
+aideck/aideck_esp.bin
+aideck/aideck_gap8_wifi_img_streamer_with_ap*.bin
+
+# large video working files (the finished explainer.mp4 is kept)
+explainer/*.mov
+
+# compiler leftovers inside the drone app folder
+firmware/app_lookstop/**/*.o
+firmware/app_lookstop/**/*.cmd
+firmware/app_lookstop/**/.*.cmd
+firmware/app_lookstop/**/*.d
