@@ -124,11 +124,18 @@ def check_onboard(scf, ef):
         scf.cf.param.get_value('lookstop.enable')
     except Exception:
         sys.exit('The drone does not have the lookstop app - flash firmware/cf21bl_lookstop.bin first.')
-    time.sleep(2.0)
-    t = ef.timing
-    if len(t) < 5 or t[-1][6] == t[0][6]:
-        sys.exit('No EdgeFlow messages from the AI deck - flash aideck/aideck_gap8_edgeflow_stop.bin '
-                 '(and restart the drone).')
+    # the AI deck needs ~5-10 s after power-on (camera + 8-core cluster start): wait up to 15 s
+    end = time.time() + 15
+    while True:
+        time.sleep(1.0)
+        t = ef.timing
+        if len(t) >= 5 and t[-1][6] - t[-5][6] >= 2:
+            break
+        if time.time() > end:
+            sys.exit('No EdgeFlow messages from the AI deck after 15 s - flash aideck/aideck_gap8_edgeflow_stop.bin '
+                     '(and restart the drone).')
+        print('  waiting for the AI deck to start ...', flush=True)
+    t = [r for r in ef.timing if r[0] >= ef.timing[-1][0] - 2.0]
     fps = (t[-1][6] - t[0][6]) / max(1e-3, t[-1][0] - t[0][0])
     print(f'Onboard vision running: {fps:.1f} frames/s from the AI deck.')
     return fps

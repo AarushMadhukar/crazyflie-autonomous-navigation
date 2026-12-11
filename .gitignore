@@ -1,6 +1,7 @@
 # Python environments, toolchain, third-party sources (rebuildable / downloadable - see README)
 crazyflie-env/
 aideck-env/
+nn-env/
 tools/
 /src/
 aideck/src/
@@ -24,3 +25,4 @@ firmware/app_lookstop/**/*.o
 firmware/app_lookstop/**/*.cmd
 firmware/app_lookstop/**/.*.cmd
 firmware/app_lookstop/**/*.d
+nn/data/

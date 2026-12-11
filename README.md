@@ -15,7 +15,8 @@ and **AI deck**, moving toward obstacle detection and avoidance that runs **on t
 | See and stop (laptop vision) | image-expansion (looming) distance = speed / divergence | camera stop at 64 cm (posters), 76 cm (gate), target 60 |
 | **Onboard stop** | EdgeFlow on the GAP8 → STM32 app brakes by itself | **51 / 55 cm** (target 60); capture-end → brake command ~26–36 ms |
 | **8-core GAP8 cluster** | EdgeFlow parallelised on the cluster at 175 MHz | **63 → 15 ms per frame, 7.1 → 10.6 fps**, results bit-identical |
-| Go-around (onboard detection) | drone stops itself, places the obstacle, plans around it | first success 2026-12-10; side and sidestep from a 7-slice camera profile (in progress) |
+| Go-around (onboard detection) | drone stops itself, picks the side and sidestep from a 7-slice camera profile, plans around it | 2026-12-11: 4/4 flights correct side, sidestep 54–62 cm, goal reached |
+| Neural network (v0) | 72k-weight CNN, single image → distance (`nn/`) | leave-one-recording-out: 54% within ±20% (posters good, unseen gate fails) – needs OptiTrack-labelled data |
 
 Full write-up of what runs where: [`onboard_vs_laptop.md`](onboard_vs_laptop.md).
 
@@ -50,6 +51,7 @@ explainer/               explainer video
 | `aideck/calibrate_camera.py --screen` | camera calibration with the board on screen + voice guidance |
 | `aideck/aruco_distance.py --screen` | marker distance check, records automatically |
 | `aideck/edgeflow.py` | Python reference of the onboard algorithm (C version must match it) |
+| `nn/build_dataset.py`, `nn/train.py` | build labelled dataset from recordings, train + test the distance network, export ONNX |
 
 Example: `python go_around_onboard.py --quick --fly`
 
